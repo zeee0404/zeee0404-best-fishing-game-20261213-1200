@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Glowfin Hollow — one day of fishing</title>
+<meta name="description" content="A complete 2D fishing game: four spots, ten species, a bite you must read, a line that can snap, a logbook and a tackle shop.">
+<style>
+  html, body {
+    margin: 0; padding: 0; height: 100%;
+    background: #0a1a26;
+    background: radial-gradient(120% 120% at 50% 30%, #17384c 0%, #0a1a26 70%);
+    display: flex; align-items: center; justify-content: center;
+    font-family: Verdana, Geneva, sans-serif; color: #eaf4fa;
+    overflow: hidden;
+  }
+  #wrap { text-align: center; }
+  canvas {
+    display: block; margin: 0 auto;
+    border-radius: 14px;
+    box-shadow: 0 24px 70px rgba(0,0,0,0.55), 0 0 0 2px rgba(255,217,160,0.25);
+    cursor: pointer; touch-action: none;
+    background: #2c3e63;
+  }
+  #hint { margin-top: 10px; font-size: 13px; color: #8fa8b8; letter-spacing: 0.04em; }
+  #hint b { color: #ffd98a; }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <canvas id="stage" width="1280" height="720" aria-label="Glowfin Hollow fishing game"></canvas>
+  <div id="hint"><b>SPACE / hold mouse</b> cast · hook · reel &nbsp;|&nbsp; <b>1–4</b> spot &nbsp; <b>Q</b> bait &nbsp; <b>B</b> shop &nbsp; <b>L</b> log &nbsp; <b>H</b> help</div>
+</div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
